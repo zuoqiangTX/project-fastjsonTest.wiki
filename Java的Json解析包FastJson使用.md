@@ -11,7 +11,7 @@ public static final Object parse(String text); // 把JSON文本parse为JSONObjec
 *public static final JSONObject parseObject(String text)； // 把JSON文本parse成JSONObject    
 *public static final JSONArray parseArray(String text); // 把JSON文本parse成JSONArray 
 
-/**处理JSON STRING TEXT 变成javabean或javabean集合 **/
+/**处理JSON STRING TEXT 变成javabean或javabean集合**/
 *public static final  T parseObject(String text, Class clazz); // 把JSON文本parse为JavaBean 
 *public static final  List parseArray(String text, Class clazz); //把JSON文本parse成JavaBean集合 
 
